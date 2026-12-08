@@ -1,0 +1,9 @@
+# Cloudflare Pages headers
+
+# Keep the pages.dev copies (production and previews) out of search results,
+# so they never compete with lafinestrablu.com
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
